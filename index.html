@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,214 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <a class="header__logo" href="./index.html" aria-label="На главную">&lt;/HTML&gt;</a>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="content-width">
+      <div class="cards">
+        <article class="card">
+          <h2 class="card__title">Фритрек и ноль калорий</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_1" src="./images/card-1.jpg" alt="Блокнот и ноутбук на утреннем столе" fetchpriority="high" />
+            <span class="card__label" aria-hidden="true">Начало</span>
+          </div>
+          <div class="card__content">
+            <p>Перед стартом хотелось сразу понять весь путь. Я выписал первые цели и решил двигаться небольшими шагами. Первый запуск страницы в браузере оказался неожиданно приятным моментом.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_2" src="./images/card-2.jpg" alt="Дождь на окне и огни города" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Любопытство</span>
+          </div>
+          <div class="card__content">
+            <p>Первые теги казались простыми, пока не пришлось самому выбирать структуру страницы. С каждым упражнением стало понятнее, как смысловая разметка помогает и браузеру, и человеку.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">1 спринт: А если не получится?</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_3" src="./images/card-3.jpg" alt="Лестница, ведущая к свету" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Сомнение</span>
+          </div>
+          <div class="card__content">
+            <p>Иногда ошибка находилась в одной букве, а поиск занимал целый вечер. Я научился читать сообщения браузера, проверять предположения по одному и делать паузу, когда внимание устало.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_4" src="./images/card-4.jpg" alt="Чашка чая рядом с книгой" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Азарт</span>
+          </div>
+          <div class="card__content">
+            <p>Сетка и флексбокс открыли много способов расположить элементы. Хотелось добиться точного совпадения с макетом, поэтому я чаще проверял размеры и поведение страницы на разных экранах.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_5" src="./images/card-5.jpg" alt="Солнечная лесная тропа" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Поддержка</span>
+          </div>
+          <div class="card__content">
+            <p>Разборы и обсуждения помогли увидеть другие решения знакомых задач. Теперь я стараюсь сначала сформулировать вопрос, а затем сравнить свой подход с опытом других разработчиков.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_6" src="./images/card-6.jpg" alt="Монитор на ночном рабочем столе" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Новые идеи</span>
+          </div>
+          <div class="card__content">
+            <p>Когда привычный способ переставал работать, я возвращался к документации и пробовал маленькие примеры. Так сложные эффекты постепенно распадались на понятные свойства и состояния.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_7" src="./images/card-7.jpg" alt="Мост над рекой в тумане" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Передышка</span>
+          </div>
+          <div class="card__content">
+            <p>В какой-то момент задач стало больше, чем свободного времени. Короткие перерывы и список ближайших шагов помогли вернуться к работе без лишней спешки.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">«Сейчас будут танцы»</h2>
+          <div class="card__image-container">
+            <img class="card__image card__image_type_8" src="./images/card-8.jpg" alt="Горная вершина на рассвете" loading="lazy" />
+            <span class="card__label" aria-hidden="true">Уверенность</span>
+          </div>
+          <div class="card__content">
+            <p>Анимации добавили странице характер. Особенно интересно было связать состояния кнопок со временем переходов. В конце я ещё раз прошёлся по проекту с клавиатуры и проверил результат на узком экране.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-pressed="false" aria-label="Переключить отметку «Нравится»">
+                <svg class="like-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" fill="transparent" d="M12 12h4v4h4v4h-4v4h-4v-4H8v-8h4z"/>
+                  <path class="main-body" fill="transparent" d="M4 8h4V4h8v4h4V4h8v4h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0V8h4z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 4h8v4H8v4H4v4H0V8h4zm8 0h4v4h-4zm4 4h4V4h8v4h4v8h-4v-4h-4V8h-4v4h-4zM4 16h4v4h4v4h4v4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-8v-4H8v-4H4z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 2h4v2H0zm28 0h4v2h-4zM0 22h4v2H0zm28 0h4v2h-4zM14 0h4v2h-4z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="save-area">
+        <button class="button save-button" type="button" id="save-button">
+          <svg class="button__icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+          <span class="button__text">Сохранить на память</span>
+        </button>
+      </div>
+    </main>
+    <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-title">
+      <div class="dialog__content">
+        <svg class="dialog__icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+        <p id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog">
+        <button class="button dialog__button" type="submit"><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
